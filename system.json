@@ -249,8 +249,10 @@
   "manifest": "https://raw.githubusercontent.com/El-Gobbo/lone-wolf-fists/refs/tags/v1.2.4/system.json",
   "download": "https://github.com/El-Gobbo/lone-wolf-fists/releases/download/v1.2.4/lone-wolf-fists.zip",
   "background": "systems/lone-wolf-fists/assets/logo.png",
-  "gridDistance": 5,
-  "gridUnits": "ft",
+  "grid": {
+  "distance": 5,
+  "units": "ft"
+},
   "primaryTokenAttribute": "health.value",
   "secondaryTokenAttribute": "power.lvl"
 }

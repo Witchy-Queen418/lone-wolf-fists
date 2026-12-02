@@ -14,9 +14,11 @@ export class lwfActor extends Actor {
 
   /** @override */
   prepareBaseData() {
-    // Data modifications in this step occur before processing embedded
-    // documents or derived data.
-  }
+  super.prepareBaseData();
+
+  // Data modifications in this step occur before processing embedded
+  // documents or derived data.
+}
 
   /**
    * @override
