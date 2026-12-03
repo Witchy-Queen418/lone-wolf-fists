@@ -6,6 +6,18 @@
 
 ## 1.2.5-rc.1 (2026-12-02)
 
+## 1.2.5-rc.2 (2026-12-03)
+
+### Installation and Distribution
+
+- Added a dedicated installation manifest for the V14 compatibility fork.
+- Enabled installation through Foundry's package manager.
+- Established a dedicated release branch for future update distribution.
+- Added a version-specific GitHub download URL.
+- No changes to gameplay mechanics or character data models.
+
+Direct installation and update functionality are subject to deployment testing. All known limitations from rc.1 remain applicable.
+
 ### Unofficial Foundry V14 Compatibility Port
 
 Maintained by Witch Queen IAO.
